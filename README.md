@@ -1,8 +1,8 @@
-# API Tienda FastAPI 🛒
+# API Tienda FastAPI
 
 API REST desarrollada con **FastAPI** y **SQLAlchemy** que simula el backend de una tienda. Permite gestionar productos, clientes y ventas, con persistencia en una base de datos SQL (SQLite).
 
-## 🚀 Tecnologías utilizadas
+##  Tecnologías utilizadas
 
 - **Python 3**
 - **FastAPI** — framework para construir la API
@@ -11,7 +11,7 @@ API REST desarrollada con **FastAPI** y **SQLAlchemy** que simula el backend de 
 - **Pydantic** — validación de datos
 - **Uvicorn** — servidor ASGI
 
-## 📋 Funcionalidades
+## Funcionalidades
 
 ### Productos
 - `GET /productos` — listar todos los productos
@@ -31,7 +31,7 @@ API REST desarrollada con **FastAPI** y **SQLAlchemy** que simula el backend de 
 - `GET /ventas` — listar todas las ventas
 - `POST /ventas` — registrar una nueva venta (valida que el cliente y el producto existan antes de guardarla)
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 tienda/
@@ -41,7 +41,7 @@ tienda/
 └── tienda.db        # Base de datos SQLite (se genera automáticamente)
 ```
 
-## ⚙️ Instalación y uso
+## Instalación y uso
 
 1. Cloná el repositorio:
    ```bash
@@ -66,7 +66,7 @@ tienda/
 
    Desde ahí podés probar todos los endpoints directamente.
 
-## 🧠 Aprendizajes aplicados en este proyecto
+## Aprendizajes aplicados en este proyecto
 
 - Creación de una API REST con FastAPI
 - Uso de los 4 métodos HTTP principales: GET, POST, PUT, DELETE
@@ -75,7 +75,7 @@ tienda/
 - Manejo de errores con `HTTPException` y códigos de estado HTTP
 - Organización de un proyecto backend en varios archivos
 
-## 📌 Posibles mejoras futuras
+## Posibles mejoras futuras
 
 - Autenticación de usuarios con JWT
 - Relaciones entre tablas usando `ForeignKey` y `relationship` de SQLAlchemy
@@ -84,4 +84,4 @@ tienda/
 
 ---
 
-Proyecto desarrollado como parte de mi proceso de aprendizaje en desarrollo backend con Python. 🐍
+Proyecto desarrollado como parte de mi proceso de aprendizaje en desarrollo backend con Python. 
